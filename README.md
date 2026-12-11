@@ -49,7 +49,7 @@ Table 1 of the paper, so test numbers are directly comparable.
 ## Progress
 
 - [x] Data download and official COSTA splits
-- [ ] Graph loading, normalization, occupancy field (Eq. 1) and query sampling
+- [x] Graph loading, normalization, occupancy field (Eq. 1) and query sampling
 - [ ] Model: Fourier encoding, encoder (FPS + cross/self-attention), VAE, decoder
 - [ ] Training script
 - [ ] Inference: grid decoding, thresholding, skeletonization, graph extraction
